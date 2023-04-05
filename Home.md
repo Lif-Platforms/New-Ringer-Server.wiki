@@ -3,7 +3,7 @@ In this wiki, you can find helpful information to help you set up and use Ringer
 
 ## Installation and Setup
 
-**Standard Linux Setup**
+[Standard Linux Setup](https://github.com/Lif-Platforms/New-Ringer-Server/wiki/Standard-Linux-Setup)
 
 **Linux Docker Setup**
 
