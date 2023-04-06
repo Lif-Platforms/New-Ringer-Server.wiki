@@ -8,6 +8,8 @@ The first thing we will have to do to get started is to make sure we have Python
 $ python3
 ```
 If the command brings up the Python shell in the command line, you already have Python installed. To exit the shell simply press `ctrl + c`. Then move on to the next step. If you got an error, you probably don't have Python installed. To install it, just run these commands. 
+
+**Note: For each command, there is a "$" in front of it. When copying each command do not include the "$" in the command. They are simply there to show the different commands.**
 ```bash 
 $ sudo apt-get update
 $ sudo apt-get install python3.6
