@@ -1,4 +1,4 @@
-# Welcome to the New-Ringer-Server wiki!
+# Welcome to the Ringer Server official wiki!
 In this wiki, you can find helpful information to help you set up and use Ringer Server. 
 
 ## Installation and Setup
