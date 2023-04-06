@@ -19,7 +19,7 @@ $ mkdir Ringer_Server
 ```
 After you have created a directory, you now must navigate into it by running this command.
 ```bash
-$ cd /Ringer-Server
+$ cd /Ringer_Server
 ``` 
 After moving into the directory we just created, it's now time to clone the Ringer Server repository. To do this we must issue this command.
 ```bash
