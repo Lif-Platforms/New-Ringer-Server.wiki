@@ -2,6 +2,8 @@ This guide will cover installing and setting up Ringer Server on Linux.
 
 # 1. Installing Python.
 The first thing we will have to do to get started is to make sure we have Python installed on our Linux distro. To do this we can run the following command. 
+
+**Note: For each command, there is a "$" in front of it. When copying each command do not include the "$" in the command. They are simply there to show the different commands.**
 ```bash
 $ python3
 ```
@@ -14,6 +16,8 @@ Once you have successfully installed Python you are ready to move on to the next
 
 # 2. Installing Ringer Server
 The next step is to install Ringer Server on your Linux machine. To do this, we must first create a directory to install the server. To do that, we can run this command. 
+
+**Note: For each command, there is a "$" in front of it. When copying each command do not include the "$" in the command. They are simply there to show the different commands.**
 ```bash
 $ mkdir Ringer_Server
 ```
