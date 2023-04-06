@@ -32,3 +32,12 @@ $ gh repo clone Lif-Platforms/New-Ringer-Server
 After the repository is finished cloning, you are ready to move on to the next step. 
 
 # 3. Starting Ringer Server 
+Lastly, the final step is to start Ringer Server. To do this we must first navigate into the source(src) directory. To do this we can issue this command.
+```bash
+$ cd /src 
+```
+After we have done that, we can start Ringer Server by doing this command. 
+```bash
+$ python3 RingerServer.py
+```
+After issuing that command, you should see some logs that say that the server has started. If that is the case then you are all set. Your Ringer Server is now setup and running!  
