@@ -35,6 +35,8 @@ After the repository is finished cloning, you are ready to move on to the next s
 
 # 3. Starting Ringer Server 
 Lastly, the final step is to start Ringer Server. To do this we must first navigate into the source(src) directory. To do this we can issue this command.
+
+**Note: For each command, there is a "$" in front of it. When copying each command do not include the "$" in the command. They are simply there to show the different commands.**
 ```bash
 $ cd /src 
 ```
