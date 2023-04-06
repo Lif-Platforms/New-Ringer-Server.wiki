@@ -12,4 +12,19 @@ $ sudo apt-get install python3.6
 ``` 
 Once you have successfully installed Python you are ready to move on to the next step. 
 
-# 2. Install Ringer Server
+# 2. Installing Ringer Server
+The next step is to install Ringer Server on your Linux machine. To do this, we must first create a directory to install the server. To do that, we can run this command. 
+```bash
+$ mkdir Ringer_Server
+```
+After you have created a directory, you now must navigate into it by running this command.
+```bash
+$ cd /Ringer-Server
+``` 
+After moving into the directory we just created, it's now time to clone the Ringer Server repository. To do this we must issue this command.
+```bash
+$ gh repo clone Lif-Platforms/New-Ringer-Server
+``` 
+After the repository is finished cloning, you are ready to move on to the next step. 
+
+# 3. Starting Ringer Server 
