@@ -1,3 +1,3 @@
-**Lif Platforms** 
-Contact Us: Lif.Platforms@gmail.com
-About Us: https://github.com/Lif-Platforms 
+### Lif Platforms <br />
+**Contact Us:** Lif.Platforms@gmail.com <br />
+**About Us:** https://github.com/Lif-Platforms 
